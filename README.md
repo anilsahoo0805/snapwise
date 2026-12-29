@@ -30,6 +30,7 @@ curl -L -o docker-compose.yml \
 
 cat > .env <<EOF
 UPLOAD_LOCATION=./library
+DB_DATA_LOCATION=./postgres
 DB_PASSWORD=postgres
 DB_USERNAME=postgres
 DB_DATABASE_NAME=immich
@@ -78,6 +79,7 @@ curl -L -o docker-compose.yml "https://github.com/immich-app/immich/releases/lat
 
 @"
 UPLOAD_LOCATION=./library
+DB_DATA_LOCATION=./postgres
 DB_PASSWORD=postgres
 DB_USERNAME=postgres
 DB_DATABASE_NAME=immich
